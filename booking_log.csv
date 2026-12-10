@@ -1,0 +1,17 @@
+Booking ID,Show ID,Tickets Booked,Status,Total Amount,Calculated
+BK1001,12345,1,Cancelled,0.00,Yes
+BK1002,12345,12,Cancelled,0.00,Yes
+BK1003,12345,123,Cancelled,0.00,Yes
+BK1004,12346,1,Cancelled,0.00,Yes
+BK1005,12347,1,Cancelled,0.00,Yes
+BK1006,12345,2,Cancelled,0.00,Yes
+BK1007,12346,2,Cancelled,0.00,Yes
+BK1008,12346,1,Cancelled,0.00,Yes
+BK1009,12345,1,Cancelled,0.00,Yes
+BK1010,12347,1,Cancelled,0.00,No
+BK1011,12324,2,Cancelled,0.00,No
+BK1012,12324,2,Cancelled,0.00,No
+BK1013,12300,20,Cancelled,0.00,No
+BK1014,12300,10,Confirmed,12440.00,Yes
+BK1015,12300,1,Confirmed,1244.00,No
+BK1016,12300,1,Cancelled,0.00,No
